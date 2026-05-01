@@ -1,0 +1,10 @@
+[project]
+name = "netease-to-international"
+version = "0.1.0"
+description = "Convert Netease Minecraft worlds to international Bedrock format"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+netease-to-international = "netease_to_international:main"
